@@ -1,5 +1,113 @@
 [
   {
+    "id": "4977848f788e",
+    "title": "Réforme Advenir : simplification des primes pour la recharge des poids lourds en février 2027",
+    "summary": "Le programme Advenir réforme son dispositif de soutien à la recharge électrique des poids lourds, effective à partir du 1er février 2027. La nouvelle réglementation remplace le critère de statut public ou privé par un critère de puissance, annoncée le 1er décembre 2026 par l'Avere-France.",
+    "url": "https://franceroutes.fr/recharge-electrique-des-poids-lourds-simplification-des-aides-advenir-en-fevrier-2027",
+    "source": "France Routes",
+    "category": "borne",
+    "date_found": "2026-12-07"
+  },
+  {
+    "id": "d6aa60918939",
+    "title": "Bordeaux Métropole dépasse 100 000 recharges en 2026 avec sa flotte de 480 points de charge",
+    "summary": "Bordeaux Métropole atteint un cap symbolique avec plus de 100 000 sessions de recharge enregistrées en 2026 sur son réseau public, en augmentation de 40 % par rapport à 2025. Le réseau comprendra environ 190 stations et 480 points de charge d'ici fin 2026, opérés par Freshmile.",
+    "url": "https://presseagence.fr/bordeaux-vehicules-electriques-le-reseau-metropolitain-franchit-le-cap-des-100-000-recharges/",
+    "source": "Presse Agence",
+    "category": "borne",
+    "date_found": "2026-12-07"
+  },
+  {
+    "id": "708d5aded527",
+    "title": "Europe : allègement de la réglementation des bornes de recharge à partir de 2028",
+    "summary": "L'Union européenne va alléger la réglementation des bornes de recharge, en plafonnant les délais à 6 mois et en relevant le seuil à 200 kW selon l'accord du 18 novembre 2026. La nouvelle réglementation devrait s'appliquer en France probablement pas avant 2028.",
+    "url": "https://www.aet-energy.fr/2026/12/01/reglementation-des-bornes-de-recharge-ce-que-prepare-leurope/",
+    "source": "AE-T",
+    "category": "borne",
+    "date_found": "2026-12-07"
+  },
+  {
+    "id": "c62fde383411",
+    "title": "Eranovum accélère son expansion avec 73 stations prévues fin 2026",
+    "summary": "Eranovum, opérateur indépendant de recharge, a ouvert 17 stations représentant 84 points de recharge en première moitié 2026. L'objectif est d'atteindre 73 stations et 400 points de recharge d'ici fin 2026, puis 3 500 points de recharge en 2028.",
+    "url": "https://eranovum.energy/fr/salle-de-presse/eranovum-ouvre-17-nouvelles-stations-de-recharge-en-france/",
+    "source": "Eranovum",
+    "category": "borne",
+    "date_found": "2026-12-07"
+  },
+  {
+    "id": "1769c7c20f3e",
+    "title": "Beam Global et HEVO lancent recharge sans fil autonome",
+    "summary": "Beam Global et HEVO ont annoncé le 3 décembre 2026 l'intégration de leurs technologies de recharge par induction pour les véhicules autonomes et les robots. La solution combine infrastructure solaire, stockage électrique et recharge par induction électromagnétique.",
+    "url": "https://www.planet-sansfil.com/automobile/beam-global-hevo-recharge-sans-fil-vehicules-autonomes",
+    "source": "Planet Sans Fil",
+    "category": "technologie",
+    "date_found": "2026-12-07"
+  },
+  {
+    "id": "abe98c0653ca",
+    "title": "Bornes ultra-rapides à 600 kW chez Ionity",
+    "summary": "Les bornes ultra-rapides culminent désormais à 350 kW sur la majorité des stations, avec les premiers sites à 600 kW chez Ionity. Ces installations permettent une charge de 10 à 80% en 15 à 30 minutes pour les véhicules compatibles.",
+    "url": "https://www.routesdufutur-grandparis.fr/recharge-ultra-rapide-voiture-electrique/",
+    "source": "Routes du Futur Grand Paris",
+    "category": "technologie",
+    "date_found": "2026-12-07"
+  },
+  {
+    "id": "58351c6dcdaf",
+    "title": "Kempower équipe 16 stations Sprint de bornes rapides 280 kW",
+    "summary": "Pétroles Cadeko installe des bornes rapides Kempower de 280 kW dans 16 stations Sprint, du Québec à la Gaspésie, pour un total de 6,3 MW de capacité de recharge.",
+    "url": "https://www.aveq.ca/fr/actualites/une-borne-de-recharge-rapide-brcc-cest-aussi-des-retombes-economiques",
+    "source": "AVEQ",
+    "category": "entreprise",
+    "date_found": "2026-12-07"
+  },
+  {
+    "id": "6c564e32e810",
+    "title": "Milence ouvre une nouvelle station de recharge pour camions électriques",
+    "summary": "Milence a annoncé le 1er décembre 2026 la mise en service de son site de Sorigny au sud de Tours sur l'A10. Cette nouvelle étape de recharge constitue une avancée majeure pour l'électrification des transports lourds en France.",
+    "url": "https://rouleur-electrique.fr/camions-electriques-une-nouvelle-etape-de-recharge-pres-de-la10-au-sud-de-tours/",
+    "source": "Rouleur Électrique",
+    "category": "entreprise",
+    "date_found": "2026-12-07"
+  },
+  {
+    "id": "cd1782b40b2c",
+    "title": "Réforme des heures creuses pour la recharge électrique depuis le 1er décembre",
+    "summary": "La répartition des heures creuses évolue avec une distinction saisonnière (hiver/été) à partir du 1er décembre 2026, impactant environ 10 millions de foyers. Les propriétaires de véhicules électriques doivent adapter la programmation de leurs bornes de recharge.",
+    "url": "https://auto-mania.fr/actualites/heures-creuses-la-recharge-electrique-a-la-maison-change-tout-au-1er-decembre/",
+    "source": "AutoMania",
+    "category": "entreprise",
+    "date_found": "2026-12-07"
+  },
+  {
+    "id": "195cd8cdb966",
+    "title": "Recharge au travail : exonération d'avantage en nature prolongée jusqu'en 2027",
+    "summary": "Entre le 1er janvier 2023 et le 31 décembre 2027, l'utilisation à titre privé d'une borne installée sur le lieu de travail est évaluée à 0 € comme avantage en nature, y compris pour l'électricité consommée. Cette disposition favorable s'applique aussi bien aux véhicules personnels qu'aux véhicules de fonction.",
+    "url": "https://www.engie-vianeo.com/conseils/loi-voiture-electrique/",
+    "source": "ENGIE Vianeo",
+    "category": "reglementation",
+    "date_found": "2026-12-07"
+  },
+  {
+    "id": "fc24bcead796",
+    "title": "Nouvelles obligations de recharge en immeubles collectifs au Vietnam (15 décembre 2026)",
+    "summary": "À compter du 15 décembre 2026, les zones de recharge pour véhicules électriques dans les immeubles d'habitation doivent respecter de nouvelles exigences concernant l'emplacement, le système d'alimentation électrique, la sécurité incendie et la surveillance 24h/24. Ces obligations s'appliquent aux bâtiments neufs et existants.",
+    "url": "https://www.vietnam.vn/fr/tu-15-12-2026-nguoi-dan-song-tai-chung-cu-can-biet-gi-ve-quy-dinh-sac-xe-dien-moi",
+    "source": "Vietnam News Agency",
+    "category": "reglementation",
+    "date_found": "2026-12-07"
+  },
+  {
+    "id": "f745ed1f772b",
+    "title": "Revalorisation du programme Advenir 2026 avec montants d'aide augmentés",
+    "summary": "En 2026, le programme Advenir prend en charge jusqu'à 50 % du coût HT pour les infrastructures de moins de 500 kVA, avec des plafonds par point de recharge allant de 2 200 € (12-43 kW AC) à 15 000 € (> 140 kW DC). Pour les infrastructures supérieures à 500 kVA, l'aide peut atteindre jusqu'à 960 000 € HT.",
+    "url": "https://www.les-energies-renouvelables.eu/conseils/borne-de-recharge-irve/les-aides-et-subventions-pour-linstallation-de-bornes-de-recharge/",
+    "source": "ECOinfos",
+    "category": "reglementation",
+    "date_found": "2026-12-07"
+  },
+  {
     "id": "f03a9b1c2c86",
     "title": "Ralentissement du déploiement des bornes en France en 2026",
     "summary": "Le nombre de nouvelles bornes de recharge installées en France est bien plus faible en 2026 que l'année précédente, avec seulement 18 940 nouvelles bornes pour les dix premiers mois de 2026, contre plus de 26 000 pour la même période en 2025. Les vols d'infrastructures augmentent également parallèlement.",
@@ -790,113 +898,5 @@
     "source": "France Info",
     "category": "borne",
     "date_found": "2026-10-05"
-  },
-  {
-    "id": "ce6b5357b3df",
-    "title": "Honda teste la recharge sans fil par induction sur autoroute",
-    "summary": "Honda prévoit de tester une infrastructure de recharge sans fil par induction sur autoroute, utilisant des bobines intégrées à l'asphalte. Le système cible prioritairement les camions électriques pour éliminer les arrêts fréquents aux bornes et accélérer l'électrification du transport lourd, avec des tests prévus en 2027.",
-    "url": "https://www.generation-nt.com/actualites/honda-charge-sans-fil-camion-electrique-infrastructure-2082227",
-    "source": "Génération NT",
-    "category": "technologie",
-    "date_found": "2026-10-05"
-  },
-  {
-    "id": "bf359f8c48a7",
-    "title": "Porsche commercialise un système de recharge par induction pour ses véhicules électriques",
-    "summary": "Porsche devient le premier constructeur automobile à commercialiser un système de recharge par induction de 11 kW en 2026. Le nouveau Cayenne 100% électrique sera le premier modèle compatible, avec une efficacité de transfert énergétique de 90% et une installation simplifiée sans borne murale.",
-    "url": "https://newsroom.porsche.com/fr/ppdb/2025/09/porsche-wireless-charging--recharge-par-induction-pour-une-recharge-lectrique-pratique.html",
-    "source": "Porsche Newsroom",
-    "category": "technologie",
-    "date_found": "2026-10-05"
-  },
-  {
-    "id": "5da9f8f040da",
-    "title": "L'A10 confirme la faisabilité de la recharge par induction dynamique en roulant",
-    "summary": "L'expérimentation « Charge as you drive » sur 1,5 km de l'autoroute A10 près d'Angervilliers démontre la faisabilité technique de la recharge par induction en mouvement avec 900 bobines de cuivre. Le premier test réussi en octobre 2025 avec un poids lourd électrique ouvre des perspectives pour réduire les tailles de batterie et les arrêts recharge.",
-    "url": "https://www.encharge.fr/recharge-induction-roulant-autoroute-a10/",
-    "source": "Encharge",
-    "category": "technologie",
-    "date_found": "2026-10-05"
-  },
-  {
-    "id": "44750f21fd76",
-    "title": "Ionna double son réseau de recharge rapide aux États-Unis",
-    "summary": "L'opérateur Ionna, soutenu par Hyundai, Mercedes-Benz, BMW et General Motors, a plus que doublé son réseau à 180 sites aux États-Unis avec plus de 40 Rechargeries en partenariat avec Circle K. La plateforme déploie Plug & Charge en octobre pour Volvo, Toyota et Lexus.",
-    "url": "https://www.pathtopark.fr/le-reseau-de-recharge-rapide-des-vehicules-electriques-soutenu-par-les-constructeurs-automobiles-a-plus-que-double-en-2026/",
-    "source": "Path to Park",
-    "category": "entreprise",
-    "date_found": "2026-10-05"
-  },
-  {
-    "id": "6e69552320a3",
-    "title": "VoltaBack lève 2,8 millions d'euros pour le remboursement de recharge à domicile",
-    "summary": "VoltaBack, solution innovante de remboursement des frais de recharge à domicile, boucle une levée de 2,8 millions d'euros auprès de Serena et business angels en semaine 40 de 2026.",
-    "url": "https://multeam.substack.com/p/les-levees-de-fonds-de-la-semaine-563",
-    "source": "Multeam Substack",
-    "category": "entreprise",
-    "date_found": "2026-10-05"
-  },
-  {
-    "id": "1a67666a1a38",
-    "title": "Revalorisation du programme Advenir en 2026 pour les copropriétés et entreprises",
-    "summary": "Le programme Advenir demeure la principale aide à l'installation de bornes en 2026, avec un périmètre recentré. Pour les copropriétés, l'aide couvre 50 % des dépenses d'achat et d'installation, avec des plafonds revalorisés selon le type d'installation (600 € pour solution individuelle, 1 660 € pour solution partagée).",
-    "url": "https://www.zeplug.com/news/recharge-vehicule-electrique-aide-advenir-et-subventions",
-    "source": "Zeplug",
-    "category": "reglementation",
-    "date_found": "2026-10-05"
-  },
-  {
-    "id": "6cd52c091bee",
-    "title": "Xpeng G9 établit des records de recharge ultra-rapide en Europe",
-    "summary": "Le SUV électrique chinois Xpeng G9 (2026) a impressionné le marché européen en établissant des records de recharge ultra-rapide. Avec sa batterie de 93,1 kWh et son architecture 800V, il atteint un pic de 453 kW, dominant ainsi le classement des véhicules les plus rapides à recharger du marché.",
-    "url": "https://www.abrablog.net/fr/category/automotive/voitures-electriques-a-charge-rapide-en-2026-le-classement-ultime",
-    "source": "Abrablog",
-    "category": "technologie",
-    "date_found": "2026-09-28"
-  },
-  {
-    "id": "1b937448d3dc",
-    "title": "Architecture 800V : nouvelle norme pour les performances de recharge",
-    "summary": "L'architecture électrique à 800 volts devient la norme pour les performances en 2026, avec les constructeurs déployant massivement des systèmes 800V voire 900V sur certains segments premium. Cette tension doublée permet d'encaisser des pics de charge phénoménaux et réduit les temps de recharge de 10 à 80 % à moins de 20 minutes sur les véhicules compatibles.",
-    "url": "https://lautomobiliste.fr/13/09/2026/voitures-electriques-recharge-trajets/",
-    "source": "L'Automobiliste",
-    "category": "technologie",
-    "date_found": "2026-09-28"
-  },
-  {
-    "id": "05dc70575680",
-    "title": "Eranovum lève 16 millions d'euros pour renforcer son réseau européen de recharge",
-    "summary": "Eranovum, principal opérateur d'infrastructure de recharge pour véhicule électrique en Europe, a levé 16 millions d'euros, dont 5 millions alloués spécifiquement au marché français. Cette levée soutient la stratégie de croissance de l'entreprise en Europe.",
-    "url": "https://www.auto-infos.fr/levee-de-fonds/",
-    "source": "Auto-Infos",
-    "category": "entreprise",
-    "date_found": "2026-09-28"
-  },
-  {
-    "id": "437f6494f752",
-    "title": "Obligations légales de paiement par carte aux stations publiques au 1er janvier 2027",
-    "summary": "Au 1er janvier 2027, les stations de recharge ouvertes au public doivent proposer le paiement à l'acte par terminal de carte bancaire. Cette évolution s'ajoute aux obligations existantes depuis 2024 concernant la recharge à l'acte et renforce l'accessibilité pour les usagers.",
-    "url": "https://kohenavocats.fr/2026/09/17/station-recharge-voiture-electrique-paiement-carte-obligations-entreprise-2027/",
-    "source": "Cabinet Kohen Avocats",
-    "category": "reglementation",
-    "date_found": "2026-09-28"
-  },
-  {
-    "id": "e8aefda2fdd4",
-    "title": "Nouvelles obligations de recharge dès janvier 2027 : norme ISO 15118-20 et paiement direct",
-    "summary": "À partir du 1er janvier 2027, la norme EN ISO 15118-20:2022 devient obligatoire pour tous les nouveaux points de recharge en mode 3. Les bornes rapides des grands axes devront proposer des terminaux de paiement direct obligatoires.",
-    "url": "https://www.generation-nt.com/actualites/obligations-2027-transformation-bornes-recharge-electrique-2081396",
-    "source": "Génération NT",
-    "category": "borne",
-    "date_found": "2026-09-21"
-  },
-  {
-    "id": "567ca4707763",
-    "title": "Evergreen Mobility ouvre ses premières stations de recharge pour poids lourds",
-    "summary": "La jeune pousse française Evergreen Mobility a ouvert ses deux premières stations dédiées à la recharge électrique des poids lourds en mai 2026, ambitionnant de couvrir l'ensemble du territoire français.",
-    "url": "https://www.cfnewsinfra.net/L-actualite/Tete-d-affiche/Evergreen-Mobility-electrise-la-recharge-des-poids-lourds-519721",
-    "source": "CFNEWSINFRA",
-    "category": "entreprise",
-    "date_found": "2026-09-21"
   }
 ]
