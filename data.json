@@ -1,5 +1,95 @@
 [
   {
+    "id": "f14c29c09269",
+    "title": "Programme Advenir prolongé jusqu'à fin 2030",
+    "summary": "Un arrêté du 28 octobre 2026 publié au Journal officiel le 20 novembre reporte l'échéance du programme Advenir de 2027 à 2030. Cette prolongation de trois ans concerne les projets de bornes en copropriété et sur l'espace public, offrant un horizon réglementaire plus stable aux installateurs.",
+    "url": "https://lautomobiliste.fr/20/11/2026/bornes-recharge-programme-advenir-prolonge-fin-2030-arrete-2026/",
+    "source": "L'Automobiliste",
+    "category": "borne",
+    "date_found": "2026-12-15"
+  },
+  {
+    "id": "5417f4880b7a",
+    "title": "15 000 nouvelles bornes de recharge déployées à partir du 1er décembre",
+    "summary": "Le gouvernement français annonce le déploiement de 15 000 bornes supplémentaires à partir du 1er décembre dans 109 territoires, dont 2 000 bornes rapides. Cette initiative vise à faciliter l'accès à la recharge pour les automobilistes locataires ou sans stationnement privé.",
+    "url": "https://croissanceinvestissement.com/15-000-bornes-de-recharge-electriques-supplementaires-dans-109-territoires/",
+    "source": "Croissance Investissement",
+    "category": "borne",
+    "date_found": "2026-12-15"
+  },
+  {
+    "id": "9dd81d580f69",
+    "title": "France franchit le cap des 200 000 points de recharge publics",
+    "summary": "Au 31 août 2026, la France comptait 200 926 points de recharge ouverts au public, en hausse de 13 % sur un an. Le nombre de sessions de recharge a progressé de 26,7 %, confirmant l'entrée du réseau français dans une nouvelle phase de maturité.",
+    "url": "https://www.observatoire-map.org/actualitesv2?id=778",
+    "source": "Observatoire MAP",
+    "category": "borne",
+    "date_found": "2026-12-15"
+  },
+  {
+    "id": "6ecdfb644af7",
+    "title": "Volkswagen déploie son réseau de recharge rapide Electrify France",
+    "summary": "Volkswagen renforce son engagement dans l'électromobilité en développant son propre réseau de recharge rapide en France sous la marque Electrify France. Cette initiative du constructeur automobile diversifie l'offre d'opérateurs de recharge sur le marché français.",
+    "url": "https://www.reseaux-recharge-voiture-electrique.com/",
+    "source": "Réseaux Recharge Voiture Électrique",
+    "category": "borne",
+    "date_found": "2026-12-15"
+  },
+  {
+    "id": "c162c4b4460a",
+    "title": "Up&Charge démontre la recharge par induction au Salon des Maires",
+    "summary": "La start-up française UPandCHARGE présente une solution de recharge par induction au Salon des Maires et des Collectivités Locales (24-26 novembre 2026), destinée aux flottes automobiles publiques. La technologie réduit jusqu'à 28% les pertes d'énergie et UPandCHARGE se positionne comme le seul acteur européen ayant déjà déployé une telle solution.",
+    "url": "https://terre-futur.com/upandcharge-mise-sur-la-recharge-par-induction/",
+    "source": "Terre Futur",
+    "category": "technologie",
+    "date_found": "2026-12-15"
+  },
+  {
+    "id": "a0bca0d133f9",
+    "title": "Étude Empa : la recharge par induction aussi efficace que par câble",
+    "summary": "Des chercheurs suisses de l'Empa ont confirmé que la recharge par induction des véhicules électriques offre un rendement d'environ 90%, comparable à celui de la recharge par câble. Cette technologie pourrait faciliter l'intégration des batteries dans le réseau comme stockage énergétique flexible.",
+    "url": "https://www.rts.ch/info/sciences-tech/2025/article/recharge-par-induction-des-voitures-electriques-aussi-efficace-qu-avec-un-cable-29078817.html",
+    "source": "RTS",
+    "category": "technologie",
+    "date_found": "2026-12-15"
+  },
+  {
+    "id": "f60e5305420f",
+    "title": "Recharge dynamique inaugurée sur l'autoroute A10 en France",
+    "summary": "Un tronçon inédit de l'autoroute A10, à quarante kilomètres au sud-ouest de Paris, vient d'être inauguré avec le projet \"Charge as you Drive\". Il s'agit de la première portion d'autoroute publique au monde permettant de recharger les véhicules électriques en mouvement par induction, développée par l'entreprise israélienne Electreon.",
+    "url": "https://fr.motor1.com/news/777654/recharge-electrique-induction-a10/",
+    "source": "Motor1",
+    "category": "technologie",
+    "date_found": "2026-12-15"
+  },
+  {
+    "id": "68d44b89e422",
+    "title": "Baromètre Avere-France : la recharge publique devient moins chère en 2026",
+    "summary": "Le septième baromètre semestriel de l'Avere-France, publié le 8 décembre 2026, constate une baisse significative des coûts de recharge sur les bornes publiques. Le budget mensuel diminue de 15,88 % sans abonnement et de 23,10 % avec abonnement comparé au semestre précédent.",
+    "url": "https://www.bevolt.com/fr-fr/automobile/actualites/actualites-recharge/356390-voiture-electrique-recharger-sur-les-bornes-publiques-coute-de-moins-en-moins-cher/",
+    "source": "Bevolt",
+    "category": "entreprise",
+    "date_found": "2026-12-15"
+  },
+  {
+    "id": "e3c448587825",
+    "title": "Electra offre sa carte de recharge gratuitement jusqu'au 31 décembre 2026",
+    "summary": "L'opérateur français Electra offre sa carte de recharge, habituellement facturée 4,99 €, jusqu'au 31 décembre 2026. Cette carte permet d'accéder à 800 000 points de recharge en Europe tous réseaux confondus.",
+    "url": "https://media.roole.fr/quotidien/au-volant/ce-qui-change-pour-les-automobilistes-en-decembre-2026-carburants-aides-financieres-recharge-stationnement",
+    "source": "Roole",
+    "category": "entreprise",
+    "date_found": "2026-12-15"
+  },
+  {
+    "id": "15233cfb3c15",
+    "title": "Réglementation stationnement et obligations d'équipement en bornes de recharge 2026",
+    "summary": "En France, depuis le 1er janvier 2025, certains bâtiments non résidentiels doivent installer des bornes de recharge. Par exemple, un bâtiment de 95 emplacements doit comporter au moins 4 points de recharge. Une place équipée d'une borne est réservée aux véhicules électriques et hybrides rechargeables en cours de charge.",
+    "url": "https://www.ville-de-cuers.com/reglementation-stationnement-vehicules-electriques/",
+    "source": "Ville de Cuers",
+    "category": "reglementation",
+    "date_found": "2026-12-15"
+  },
+  {
     "id": "4977848f788e",
     "title": "Réforme Advenir : simplification des primes pour la recharge des poids lourds en février 2027",
     "summary": "Le programme Advenir réforme son dispositif de soutien à la recharge électrique des poids lourds, effective à partir du 1er février 2027. La nouvelle réglementation remplace le critère de statut public ou privé par un critère de puissance, annoncée le 1er décembre 2026 par l'Avere-France.",
@@ -808,95 +898,5 @@
     "source": "Ekoenergetyka",
     "category": "technologie",
     "date_found": "2026-10-12"
-  },
-  {
-    "id": "3572a22b6cd6",
-    "title": "Mercedes-AMG GT 4-Door EV : record de charge à 600 kW avec cellules cylindriques refroidies",
-    "summary": "La Mercedes-AMG GT 4-Door EV devient le véhicule électrique occidental le plus rapide à recharger, capablede charger à une puissance maximale de 600 kW grâce à ses nouvelles cellules cylindriques refroidies individuellement et une capacité de 106 kWh.",
-    "url": "https://insideevs.com/features/713032/fastest-charging-electric-vehicles/",
-    "source": "InsideEVs",
-    "category": "technologie",
-    "date_found": "2026-10-12"
-  },
-  {
-    "id": "45d2af41187b",
-    "title": "Xpeng G9 : record européen de charge ultra-rapide à 453 kW",
-    "summary": "Le Xpeng G9 établit le record européen de vitesse de charge à une station publique en 2026, avec une puissance de pointe de 453 kW en architecture 800V et batterie de 93,1 kWh. Le modèle peut charger de 10% à 80% en environ 13 minutes.",
-    "url": "https://powy.energy/en/news/evolution-news/fastest-charging-electric-cars-in-2026/",
-    "source": "Powy Energy",
-    "category": "technologie",
-    "date_found": "2026-10-12"
-  },
-  {
-    "id": "eafab75c70a6",
-    "title": "Audi Q6 e-tron et Porsche Macan EV : charge rapide en 21 minutes à 80%",
-    "summary": "L'Audi Q6 e-tron et le Porsche Macan EV partagent une architecture commune et peuvent atteindre 80% de charge en seulement 21 minutes à partir de 10% via un chargeur DC rapide, démontrant les progrès de la technologie 800V dans le segment premium.",
-    "url": "https://cars.usnews.com/cars-trucks/advice/fastest-charging-electric-cars",
-    "source": "US News",
-    "category": "technologie",
-    "date_found": "2026-10-12"
-  },
-  {
-    "id": "3ad7fdf4db56",
-    "title": "ABB E-mobility introduit la série OM X pour la recharge des camions électriques",
-    "summary": "En mai 2026, ABB E-mobility a lancé la série OM X, une solution de recharge à l'échelle mégawatt conçue pour les véhicules électriques lourds. La plateforme améliore la capacité de tarification et l'efficacité opérationnelle pour les applications de transport commercial.",
-    "url": "https://www.sphericalinsights.com/fr/blogs/top-30-companies-in-global-electric-vehicle-fast-charging-system-market-industry-intelligence-report-by-spherical-insights-2026-2035",
-    "source": "Spherical Insights",
-    "category": "entreprise",
-    "date_found": "2026-10-12"
-  },
-  {
-    "id": "f550b60f623c",
-    "title": "Enquête : seulement 29% des Français jugent le réseau de recharge suffisant",
-    "summary": "Selon une enquête menée en septembre 2026, seuls 29% des Français estiment que les bornes de recharge permettent d'adopter une mobilité 100% électrique, malgré le développement croissant du réseau français.",
-    "url": "https://automobile-propre.com/articles/bornes-de-recharge-seuls-29-des-francais-jugent-le-reseau-suffisant",
-    "source": "Automobile Propre",
-    "category": "entreprise",
-    "date_found": "2026-10-12"
-  },
-  {
-    "id": "65d6d72a2d55",
-    "title": "Norme ISO 15118 obligatoire au 8 janvier 2026 pour tous les points de recharge publics",
-    "summary": "À partir du 8 janvier 2026, tous les points de recharge ouverts au public (AC ou DC) destinés aux véhicules légers et lourds doivent être conformes à la série de normes EN ISO 15118 pour garantir l'interopérabilité.",
-    "url": "https://www.avere-france.org/ce-qui-change-en-2026-pour-la-mobilite-electrique/",
-    "source": "Avere-France",
-    "category": "reglementation",
-    "date_found": "2026-10-12"
-  },
-  {
-    "id": "d75d7465f62f",
-    "title": "Mise à jour réglementaire parking et bornes : obligations légales au 8 octobre 2026",
-    "summary": "La réglementation des bornes de recharge sur les parkings impose que les parkings non résidentiels de plus de 20 places compten au moins un point de recharge par tranche de 20 emplacements, avec des normes techniques et exigences de sécurité strictes.",
-    "url": "https://izi-by-edf.fr/blog/reglementation-parking-et-borne-de-recharge-pour-vehicule-electrique-quelles-obligations",
-    "source": "Izi by EDF",
-    "category": "reglementation",
-    "date_found": "2026-10-12"
-  },
-  {
-    "id": "6fb1a5a9ec63",
-    "title": "ChargeGuru et Zeplug fusionnent sous la marque Tohmo",
-    "summary": "À compter du 1er octobre 2026, les marques ChargeGuru et Zeplug, spécialisées dans les solutions de recharge pour véhicules électriques en zone privée, se réunissent sous une nouvelle appellation unique : Tohmo.",
-    "url": "https://journalauto.com/tag/borne-de-recharge/",
-    "source": "Journal Auto",
-    "category": "borne",
-    "date_found": "2026-10-05"
-  },
-  {
-    "id": "4aa71c4dec30",
-    "title": "Borne de recharge ultra-rapide de 640 kW en Amérique du Nord",
-    "summary": "Zone Énergie a installé une borne de recharge ultra-rapide de 640 kW chez Dupont Ford à Saint-Jean-sur-Richelieu, la plus puissante d'Amérique du Nord selon les informations du 1er octobre 2026.",
-    "url": "https://www.aveq.ca/fr/actualites/category/bornes-de-recharge/5",
-    "source": "AVEQ",
-    "category": "borne",
-    "date_found": "2026-10-05"
-  },
-  {
-    "id": "5a629deb5fad",
-    "title": "Compétition féroce sur les tarifs des bornes en grande surface",
-    "summary": "Des bornes de recharge apparaissent sur les parkings des grandes surfaces en France, où les distributeurs se livrent à une concurrence acharnée sur les prix pour attirer les clients électromobilistes.",
-    "url": "https://franceinfo.fr/economie/supermarches-la-bataille-des-bornes-de-recharge_8221204.html",
-    "source": "France Info",
-    "category": "borne",
-    "date_found": "2026-10-05"
   }
 ]
