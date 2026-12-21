@@ -1,5 +1,86 @@
 [
   {
+    "id": "6fbc82f629b9",
+    "title": "Nouvelle aire de service 100% électrique ouvre en Bretagne avec 6 bornes ultra-rapides",
+    "summary": "Une aire de service exclusivement dédiée à la recharge des véhicules électriques a ouvert le 23 décembre 2026 sur la RN165 à Saint-Yvi (Finistère), équipée de six bornes de recharge ultra-rapide de Fastned.",
+    "url": "https://ouest-france.fr/economie/transports/voiture-electrique/elle-est-equipee-de-six-bornes-de-recharge-ultra-rapide-une-nouvelle-aire-de-service-ouvre-ce-mercredi-sur-la-rn165-pres-de-concarneau-2740db24-fd52-11f1-a606-fb5dc38b9a4b",
+    "source": "Ouest-France",
+    "category": "borne",
+    "date_found": "2026-12-21"
+  },
+  {
+    "id": "848f7fb2b990",
+    "title": "ENGIE Vianeo élargit son offre de recharge nocturne à 472 points de charge",
+    "summary": "ENGIE Vianeo a annoncé le 10 décembre 2026 l'extension de son offre « Super Heures Creuses » à 61 stations en France, permettant une recharge à 0,29 €/kWh la nuit jusqu'au 31 décembre 2026, avec deux nouvelles stations à Toulouse et Paris.",
+    "url": "https://lautomobiliste.fr/10/12/2026/engie-vianeo-recharge-electrique-super-heures-creuses-stations/",
+    "source": "L'Automobiliste",
+    "category": "borne",
+    "date_found": "2026-12-21"
+  },
+  {
+    "id": "f61901beefeb",
+    "title": "Oreve et ABB E-mobility accélèrent le déploiement de stations pour poids lourds électriques",
+    "summary": "Oreve et ABB E-mobility comptent mettre en service douze nouveaux sites dédiés aux camions électriques d'ici fin 2028, cumulant 100 points de charge haute puissance, selon l'annonce du 20 novembre 2026.",
+    "url": "https://journaldupoidslourd.com/tag/recharge-electrique/",
+    "source": "Journal du Poids Lourd",
+    "category": "borne",
+    "date_found": "2026-12-21"
+  },
+  {
+    "id": "5c418044f718",
+    "title": "20 appels d'offres pour bornes de recharge lancés avant Noël 2026",
+    "summary": "Selon le recensement du 21 décembre 2026, 20 marchés publics de déploiement et maintenance de bornes de recharge sont ouverts en France, avec des échéances avant la fin décembre et en début 2027.",
+    "url": "https://www.tesla-mag.com/appels-offres-installateurs-semaine-21-decembre-2026/",
+    "source": "Tesla Mag",
+    "category": "borne",
+    "date_found": "2026-12-21"
+  },
+  {
+    "id": "743ddfaab027",
+    "title": "Tesla Model Z 2026 : charge ultra-rapide en 15-18 minutes",
+    "summary": "Le nouveau Tesla Model Z pour 2026 est optimisé pour la charge ultra-rapide en utilisant les Superchargeurs V4 de Tesla, permettant une charge de 10 à 80% en environ 15-18 minutes. Ce modèle représente l'évolution de Tesla dans la technologie de recharge haut débit.",
+    "url": "https://jinyuautos.com/blog/fastest-charging-evs-of-2025-2026/",
+    "source": "Jinyu Autos",
+    "category": "technologie",
+    "date_found": "2026-12-21"
+  },
+  {
+    "id": "8f31e3dcda54",
+    "title": "Powerdot lève 357,5 millions d'euros pour étendre son réseau européen",
+    "summary": "Powerdot a obtenu 357,5 millions d'euros de financement bancaire engagé, avec une ligne optionnelle de 100 millions d'euros supplémentaires, pour développer son réseau de recharge sur les parkings commerciaux, restaurants et hôtels en Europe.",
+    "url": "https://rouleur-electrique.fr/recharger-pendant-vos-courses-powerdot-finance-lextension-de-son-reseau/",
+    "source": "Rouleur Électrique",
+    "category": "entreprise",
+    "date_found": "2026-12-21"
+  },
+  {
+    "id": "f3a065be1a8f",
+    "title": "Renault et Tohmo lancent la recharge bidirectionnelle V2G en copropriétés",
+    "summary": "Renault et Tohmo déploient depuis décembre 2026 une solution de recharge bidirectionnelle (V2G) aux résidents de certaines copropriétés françaises, utilisant la borne Plug Inn Powerbox, permettant des économies équivalentes à 5 000 km de recharge annuelle.",
+    "url": "https://motorsactu.com/renault-tohmo-v2g-copropriete-recharge-bidirectionnelle-plug-inn-powerbox/",
+    "source": "Motors Actu",
+    "category": "entreprise",
+    "date_found": "2026-12-21"
+  },
+  {
+    "id": "e3ae2db8cb53",
+    "title": "Tesla ouvre plus de 20 000 points de recharge aux véhicules Hyundai électriques",
+    "summary": "Tesla a étendu l'accès à son réseau de recharge aux véhicules électriques Hyundai, leur donnant accès à plus de 20 000 points de recharge, renforçant l'interopérabilité des réseaux de charge.",
+    "url": "https://rouleur-electrique.fr/",
+    "source": "Rouleur Électrique",
+    "category": "entreprise",
+    "date_found": "2026-12-21"
+  },
+  {
+    "id": "e483dd977958",
+    "title": "Revalorisation des barèmes ADVENIR en copropriété à partir du 1er avril 2026",
+    "summary": "Le programme ADVENIR a revu à la hausse ses barèmes d'aide à partir du 1er avril 2026, avec des plafonds renforcés pour les installations individuelles, partagées et les infrastructures collectives, notamment pour les parkings extérieurs. La France comptait 190 878 points de recharge ouverts au public au 28 février 2026.",
+    "url": "https://www.les-energies-renouvelables.eu/conseils/borne-de-recharge-irve/reglementation-borne-de-recharge-loi-lom/",
+    "source": "Les Énergies Renouvelables",
+    "category": "reglementation",
+    "date_found": "2026-12-21"
+  },
+  {
     "id": "f14c29c09269",
     "title": "Programme Advenir prolongé jusqu'à fin 2030",
     "summary": "Un arrêté du 28 octobre 2026 publié au Journal officiel le 20 novembre reporte l'échéance du programme Advenir de 2027 à 2030. Cette prolongation de trois ans concerne les projets de bornes en copropriété et sur l'espace public, offrant un horizon réglementaire plus stable aux installateurs.",
@@ -817,86 +898,5 @@
     "source": "Waat",
     "category": "technologie",
     "date_found": "2026-10-19"
-  },
-  {
-    "id": "7a6eef5360d8",
-    "title": "Geely Holding acquiert 30% de NIO Power",
-    "summary": "Le groupe automobile chinois Geely Holding a acquis une participation de 30% dans NIO Power, la filiale de recharge et batterie de remplacement du constructeur NIO. Cette opération renforce la position de NIO dans l'infrastructure de recharge et les technologies d'échange de batteries.",
-    "url": "https://www.evcandi.com/company-news",
-    "source": "EV Candi",
-    "category": "entreprise",
-    "date_found": "2026-10-19"
-  },
-  {
-    "id": "f0facb04a187",
-    "title": "Source EV s'associe à PowerGoodies pour un programme de récompenses",
-    "summary": "Source EV, le réseau de recharge ultra-rapide créé par TotalEnergies et SSE, a nommé PowerGoodies comme programme officiel de récompenses au Royaume-Uni et en Irlande. Cette initiative cible particulièrement les flottes commerciales et les conducteurs réguliers.",
-    "url": "https://www.evcandi.com/news",
-    "source": "EV Candi",
-    "category": "entreprise",
-    "date_found": "2026-10-19"
-  },
-  {
-    "id": "124b6eed1195",
-    "title": "BYD annonce le déploiement de 30 bornes ultrarapides en France",
-    "summary": "Le constructeur chinois BYD prévoit d'installer 30 bornes de recharge ultrarapide (flash charging) en France d'ici fin 2026, avec pour objectif 3 000 bornes en Europe à l'horizon 2027. Ces bornes de 1 500 kW permettent de recharger 70% d'une batterie en cinq minutes.",
-    "url": "https://www.franceinfo.fr/economie/automobile/le-constructeur-automobile-chinois-byd-vise-l-installation-de-30-bornes-de-recharge-pour-vehicules-electriques-d-ici-la-fin-de-l-annee-3000-en-europe-d-ici-fin-2027_8238772.html",
-    "source": "France Info",
-    "category": "entreprise",
-    "date_found": "2026-10-19"
-  },
-  {
-    "id": "c70033e920f9",
-    "title": "UPandCHARGE lève des fonds et développe la recharge par induction",
-    "summary": "La startup française UPandCHARGE spécialisée dans la recharge par induction annonce une levée de fonds avant 2027 et la préparation d'une borne DC de 100 kW. L'entreprise présentera ses innovations au Mondial de l'Auto 2026.",
-    "url": "https://www.enerzine.com/upandcharge-presente-sa-recharge-par-induction-au-mondial-de-lauto-2026/197303-2026-10",
-    "source": "Enerzine",
-    "category": "entreprise",
-    "date_found": "2026-10-19"
-  },
-  {
-    "id": "4f9c40c98d96",
-    "title": "Gouvernement français annonce transparence tarifaire des bornes publiques dès 2027",
-    "summary": "Le gouvernement a présenté le 15 octobre 2026 des mesures pour mettre fin au manque de transparence des tarifs sur les bornes publiques. Plusieurs obligations entreront progressivement en vigueur à partir de 2027 pour améliorer la clarté des prix aux utilisateurs.",
-    "url": "https://www.automobile-propre.com/articles/bornes-de-recharge-bonne-nouvelle-le-gouvernement-veut-mettre-fin-au-flou-sur-les-prix/",
-    "source": "Automobile Propre",
-    "category": "reglementation",
-    "date_found": "2026-10-19"
-  },
-  {
-    "id": "ba63307ec8b3",
-    "title": "Rappel de sécurité : borne JATRHG S1 en risque de choc électrique (octobre 2026)",
-    "summary": "Une borne de recharge JATRHG modèle S1 de 7 kW a été rappelée le 8 octobre 2026 en raison d'un risque de choc électrique. Cette borne n'est pas conforme à la réglementation française applicable aux secteurs résidentiel et tertiaire.",
-    "url": "https://kohenavocats.fr/2026/10/14/borne-recharge-rappelee-entreprise-installateur-exploitant-decisions-2026/",
-    "source": "Maître Reda Kohen Avocats",
-    "category": "reglementation",
-    "date_found": "2026-10-19"
-  },
-  {
-    "id": "62903eaf621c",
-    "title": "Pénalités financières 2026 pour non-conformité aux obligations LOM",
-    "summary": "En 2026, les entreprises ne respectant pas les quotas de points de charge imposés par la loi LOM s'exposent à des pénalités de 4 000 € par emplacement manquant, avec des sanctions augmentant à 5 000 € par infraction à partir de 2027.",
-    "url": "https://bigmedia.bpifrance.fr/nos-dossiers/bornes-de-recharge-en-entreprise-une-transition-vers-la-mobilite-electrique-et-durable",
-    "source": "Bpi France",
-    "category": "reglementation",
-    "date_found": "2026-10-19"
-  },
-  {
-    "id": "67f8f2702ad4",
-    "title": "France : 200 926 points de recharge accessibles au public",
-    "summary": "Au 31 août 2026, la France compte 200 926 points de recharge accessibles au public, en progression de 13% sur un an. Cette croissance reflète l'accélération du déploiement des infrastructures de recharge sur le territoire français.",
-    "url": "https://www.techniques-ingenieur.fr/actualite/articles/apres-les-voitures-electriques-la-chine-veut-aussi-conquerir-le-marche-des-bornes-de-recharge-164641/",
-    "source": "Techniques de l'Ingénieur",
-    "category": "borne",
-    "date_found": "2026-10-12"
-  },
-  {
-    "id": "7437d2a52037",
-    "title": "MCS : déploiement commercial en 2026 pour charge ultra-rapide des camions",
-    "summary": "Le système de charge mégawatt (MCS) entre en phase de déploiement commercial en 2026 pour les véhicules utilitaires lourds, permettant la recharge de batteries de 200-600 kWh en moins de 45 minutes avec des puissances dépassant 1 MW. La première installation SAT1500 MCS est opérationnelle au hub de charge ST1 en Norvège.",
-    "url": "https://ekoenergetyka.com/blog/five-emobility-trends-2026/",
-    "source": "Ekoenergetyka",
-    "category": "technologie",
-    "date_found": "2026-10-12"
   }
 ]
